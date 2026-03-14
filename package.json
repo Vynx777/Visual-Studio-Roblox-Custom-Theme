@@ -1,0 +1,25 @@
+{
+  "name": "roblox-studio-theme",
+  "displayName": "Roblox Studio Theme",
+  "description": "Roblox Studio Based Theme By chomiczek",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Roblox Studio",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Roblox Studio-color-theme.json"
+      }
+    ],
+    "configurationDefaults": {
+      "editor.fontFamily": "'JetBrains Mono', 'Fira Mono'",
+      "editor.fontSize": 14
+    }
+  }
+}
